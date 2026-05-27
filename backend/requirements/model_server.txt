@@ -92,7 +92,7 @@ colorama==0.4.6 ; sys_platform == 'win32'
     # via
     #   click
     #   tqdm
-cryptography==46.0.6
+cryptography==46.0.7
     # via
     #   google-auth
     #   pyjwt
@@ -158,7 +158,7 @@ huggingface-hub==0.35.3
     #   sentence-transformers
     #   tokenizers
     #   transformers
-idna==3.11
+idna==3.15
     # via
     #   anyio
     #   httpx
@@ -189,7 +189,7 @@ kombu==5.5.4
     # via celery
 kubernetes==31.0.0
     # via onyx
-litellm==1.81.6
+litellm==1.83.7
     # via onyx
 markupsafe==3.0.3
     # via jinja2
@@ -267,7 +267,7 @@ packaging==24.2
     #   transformers
 parameterized==0.9.0
     # via cohere
-pillow==12.1.1
+pillow==12.2.0
     # via sentence-transformers
 prometheus-client==0.23.1
     # via
@@ -316,11 +316,11 @@ python-dateutil==2.8.2
     #   botocore
     #   celery
     #   kubernetes
-python-dotenv==1.1.1
+python-dotenv==1.2.2
     # via
     #   litellm
     #   pydantic-settings
-python-multipart==0.0.22
+python-multipart==0.0.27
     # via mcp
 pywin32==311 ; sys_platform == 'win32'
     # via mcp
@@ -419,7 +419,7 @@ tqdm==4.67.1
     #   openai
     #   sentence-transformers
     #   transformers
-transformers==4.53.0
+transformers==5.0.0rc3
     # via
     #   onyx
     #   sentence-transformers
@@ -452,7 +452,7 @@ typing-inspection==0.4.2
     #   pydantic-settings
 tzdata==2025.2
     # via kombu
-urllib3==2.6.3
+urllib3==2.7.0
     # via
     #   botocore
     #   kubernetes
